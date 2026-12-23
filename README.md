@@ -39,7 +39,7 @@ The **FALCON-II** is a high-speed, scratch-designed experimental scale Supersoni
 ## Visual Looks
 <p align="center"><img width="1362" height="534" alt="Test 2, Apparently beeter than test 1" src="https://github.com/user-attachments/assets/b00a21c9-57b2-402f-b51c-b39af748ea0c" />
 <img width="1362" height="534" alt="sf" src="https://github.com/user-attachments/assets/a905a3f0-0372-46f4-bb01-45e64954d190" />
-<img width="1362" height="534" alt="bh" src="https://github.com/user-attachments/assets/21f31ffe-3785-4865-8d1a-586c7423e98d" />
+<img width="1366" height="538" alt="Test 2, Apparently beeter than test 1" src="https://github.com/user-attachments/assets/4c5dee63-bcf6-4e59-b41c-2093c3c5eab6" />
 </p>
 ---
 
@@ -54,14 +54,9 @@ TBD
 
 ---
 
-
-
 <p align="center">
  TBD
 </p>
 
 ---
-
-## Success Criteria & Flight Goals
-.
 
